@@ -1,4 +1,4 @@
-Welcome to the flexible_fec wiki! This is copied from my master's thesis which you can find here http://urn.nb.no/URN:NBN:no-69967
+Welcome to the flexible_fec wiki! This is copied from my master's thesis which you can find here http://urn.nb.no/URN:NBN:no-69967. For now, refer to the thesis for figures.
 
 # Chapter 5 - Implementation
 In this chapter, we present an implementation of the most recent FEC draft
