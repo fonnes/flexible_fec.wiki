@@ -1,7 +1,6 @@
 Welcome to the flexible_fec wiki! This is copied from my master|s thesis which you can find here http://urn.nb.no/URN:NBN:no-69967
 
-# Chapter 5
-# Implementation
+# Chapter 5 - Implementation
 In this chapter, we present an implementation of the most recent FEC draft
 to measure the benefit of the FEC repair scheme, and also the disadvantage
 of introduced latency. This implementation consists of FEC encoding and
